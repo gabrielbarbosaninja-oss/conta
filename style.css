@@ -1,0 +1,86 @@
+
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Poppins,sans-serif;background:#050505;color:#fff;overflow-x:hidden}
+canvas{position:fixed;top:0;left:0;z-index:-1}
+
+.navbar{
+display:flex;justify-content:space-between;align-items:center;
+padding:20px 50px;background:rgba(0,0,0,.6);
+backdrop-filter:blur(12px);position:fixed;width:100%;z-index:10
+}
+
+.logo{font-weight:800;font-size:20px;letter-spacing:1px}
+
+.nav-btn{
+background:linear-gradient(45deg,#ff002b,#990000);
+padding:10px 20px;border-radius:8px;text-decoration:none;color:#fff;
+transition:.3s
+}
+.nav-btn:hover{transform:scale(1.05)}
+
+.hero{
+height:100vh;display:flex;flex-direction:column;justify-content:center;
+align-items:center;text-align:center;padding:0 20px
+}
+
+.hero h1{
+font-size:52px;font-weight:800;margin-bottom:20px
+}
+.hero span{color:#ff002b}
+
+.hero p{opacity:.8;margin-bottom:30px;font-size:18px}
+
+.cta{
+padding:18px 40px;border-radius:8px;
+background:linear-gradient(45deg,#ff002b,#990000);
+text-decoration:none;color:#fff;font-weight:600;
+box-shadow:0 0 25px #ff002b;transition:.3s
+}
+.cta:hover{transform:scale(1.08);box-shadow:0 0 45px #ff002b}
+
+.glass-section{
+padding:100px 20px;text-align:center
+}
+
+.glass-section h2{margin-bottom:50px;font-size:34px}
+
+.cards{
+display:flex;gap:30px;justify-content:center;flex-wrap:wrap
+}
+
+.card{
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,0,43,0.3);
+backdrop-filter:blur(10px);
+padding:40px;border-radius:16px;
+width:300px;transition:.4s
+}
+
+.card:hover{
+transform:translateY(-10px);
+border-color:#ff002b;
+box-shadow:0 0 30px rgba(255,0,43,0.4)
+}
+
+.gallery-section{
+padding:100px 20px;text-align:center
+}
+
+.gallery{
+display:flex;gap:25px;flex-wrap:wrap;justify-content:center
+}
+
+.gallery img{
+width:300px;border-radius:16px;
+transition:.4s
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+box-shadow:0 0 40px rgba(255,0,43,0.6)
+}
+
+footer{
+padding:40px;text-align:center;background:#000;
+border-top:1px solid rgba(255,0,43,0.3)
+}
